@@ -1,6 +1,6 @@
 Aera possui as seguintes entidades:  
  - [[Cursos|Curso]] (_Courses_)  
- - Turmas (_Groups_)  
+ - [[Turmas|Turma]] (_Groups_)  
  - Aulas  (_Class_)  
  - Alunos (_Students_)  
 
