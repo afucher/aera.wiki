@@ -1,4 +1,4 @@
-Aera possui as seguintes entidades:  
+**Aera** possui as seguintes entidades:  
  - [[Cursos|Curso]] (_Courses_)  
  - [[Turmas|Turma]] (_Groups_)  
  - [[Aulas|Aula]]  (_Class_)  
