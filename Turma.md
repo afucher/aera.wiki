@@ -6,4 +6,5 @@ Ela possui os seguintes atributos:
  - Data de fim;  
  - Periodicidade: (Semanal, Quinzenal, Mensal);  
  - Dias da semana com aula;  
+ - Horário;  
  - Professor (TBD);  
